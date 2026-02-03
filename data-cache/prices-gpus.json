@@ -1,0 +1,39 @@
+{
+  "metadata": {
+    "lastUpdated": "2026-02-03T17:04:56.431Z",
+    "source": "aggregated-gpu-prices",
+    "version": "1.0"
+  },
+  "data": [
+    {
+      "componentId": "gtx-1660",
+      "componentName": "GTX 1660",
+      "componentType": "gpu",
+      "minPrice": 220,
+      "maxPrice": 225,
+      "avgPrice": 222.5,
+      "snapshotCount": 2,
+      "lastUpdated": "2026-02-03T17:04:56.431Z"
+    },
+    {
+      "componentId": "rtx-3060",
+      "componentName": "RTX 3060",
+      "componentType": "gpu",
+      "minPrice": 315,
+      "maxPrice": 325,
+      "avgPrice": 320,
+      "snapshotCount": 3,
+      "lastUpdated": "2026-02-03T17:04:56.431Z"
+    },
+    {
+      "componentId": "rtx-3070",
+      "componentName": "RTX 3070",
+      "componentType": "gpu",
+      "minPrice": 490,
+      "maxPrice": 500,
+      "avgPrice": 495,
+      "snapshotCount": 2,
+      "lastUpdated": "2026-02-03T17:04:56.431Z"
+    }
+  ]
+}

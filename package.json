@@ -7,7 +7,11 @@
     "test": "ts-node test/upgrade.test.ts",
     "dev": "ts-node-dev --respawn src/server.ts",
     "build": "tsc",
-    "start": "node dist/server.js"
+    "start": "node dist/server.js",
+    "ingest": "ts-node src/cli/ingest.ts all",
+    "ingest:cpus": "ts-node src/cli/ingest.ts cpus",
+    "ingest:gpus": "ts-node src/cli/ingest.ts gpus",
+    "ingest:prices": "ts-node src/cli/ingest.ts prices"
   },
   "keywords": [],
   "author": "",

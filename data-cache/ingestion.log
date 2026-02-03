@@ -1,0 +1,20 @@
+{"timestamp":"2026-02-03T17:04:56.429Z","level":"info","message":"=== Starting complete data ingestion ==="}
+{"timestamp":"2026-02-03T17:04:56.429Z","level":"info","message":"Starting CPU data ingestion"}
+{"timestamp":"2026-02-03T17:04:56.430Z","level":"info","message":"Successfully ingested CPUs","details":{"count":22,"tierBreakdown":{"low":3,"mid":2,"high":7,"enthusiast":10}}}
+{"timestamp":"2026-02-03T17:04:56.430Z","level":"info","message":"Starting GPU data ingestion"}
+{"timestamp":"2026-02-03T17:04:56.431Z","level":"info","message":"Successfully ingested GPUs","details":{"count":26,"tierBreakdown":{"low":2,"mid":6,"high":7,"enthusiast":11}}}
+{"timestamp":"2026-02-03T17:04:56.431Z","level":"info","message":"Starting price data ingestion"}
+{"timestamp":"2026-02-03T17:04:56.431Z","level":"info","message":"Fetching price snapshots for cpu"}
+{"timestamp":"2026-02-03T17:04:56.431Z","level":"info","message":"Fetched 8 price snapshots for cpu"}
+{"timestamp":"2026-02-03T17:04:56.431Z","level":"info","message":"Fetching price snapshots for gpu"}
+{"timestamp":"2026-02-03T17:04:56.431Z","level":"info","message":"Fetched 7 price snapshots for gpu"}
+{"timestamp":"2026-02-03T17:04:56.431Z","level":"info","message":"Successfully ingested prices","details":{"cpuCount":3,"gpuCount":3,"totalSnapshots":15}}
+{"timestamp":"2026-02-03T17:04:56.432Z","level":"info","message":"=== Ingestion complete ===","details":{"success":true,"cpuCount":22,"gpuCount":26,"cpuPricesCount":3,"gpuPricesCount":3,"timestamp":"2026-02-03T17:04:56.432Z"}}
+{"timestamp":"2026-02-03T17:06:02.104Z","level":"info","message":"Loaded CPUs from cache","details":{"count":22,"lastUpdated":"2026-02-03T17:04:56.430Z"}}
+{"timestamp":"2026-02-03T17:06:02.104Z","level":"info","message":"Loaded GPUs from cache","details":{"count":26,"lastUpdated":"2026-02-03T17:04:56.431Z"}}
+{"timestamp":"2026-02-03T17:06:40.364Z","level":"info","message":"Starting CPU-only ingestion"}
+{"timestamp":"2026-02-03T17:06:40.365Z","level":"info","message":"Starting CPU data ingestion"}
+{"timestamp":"2026-02-03T17:06:40.365Z","level":"info","message":"Successfully ingested CPUs","details":{"count":22,"tierBreakdown":{"low":3,"mid":2,"high":7,"enthusiast":10}}}
+{"timestamp":"2026-02-03T17:06:40.365Z","level":"info","message":"CPU ingestion complete","details":{"success":true,"cpuCount":22,"timestamp":"2026-02-03T17:06:40.365Z"}}
+{"timestamp":"2026-02-03T17:11:16.020Z","level":"info","message":"Loaded CPUs from cache","details":{"count":22,"lastUpdated":"2026-02-03T17:06:40.365Z"}}
+{"timestamp":"2026-02-03T17:11:16.021Z","level":"info","message":"Loaded GPUs from cache","details":{"count":26,"lastUpdated":"2026-02-03T17:04:56.431Z"}}

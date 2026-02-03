@@ -1,0 +1,39 @@
+{
+  "metadata": {
+    "lastUpdated": "2026-02-03T17:04:56.431Z",
+    "source": "aggregated-cpu-prices",
+    "version": "1.0"
+  },
+  "data": [
+    {
+      "componentId": "amd-ryzen-5-3600",
+      "componentName": "AMD Ryzen 5 3600",
+      "componentType": "cpu",
+      "minPrice": 175,
+      "maxPrice": 185,
+      "avgPrice": 180,
+      "snapshotCount": 3,
+      "lastUpdated": "2026-02-03T17:04:56.431Z"
+    },
+    {
+      "componentId": "amd-ryzen-5-5600",
+      "componentName": "AMD Ryzen 5 5600",
+      "componentType": "cpu",
+      "minPrice": 220,
+      "maxPrice": 225,
+      "avgPrice": 222.5,
+      "snapshotCount": 2,
+      "lastUpdated": "2026-02-03T17:04:56.431Z"
+    },
+    {
+      "componentId": "intel-core-i5-12400",
+      "componentName": "Intel Core i5-12400",
+      "componentType": "cpu",
+      "minPrice": 200,
+      "maxPrice": 215,
+      "avgPrice": 208.33,
+      "snapshotCount": 3,
+      "lastUpdated": "2026-02-03T17:04:56.431Z"
+    }
+  ]
+}

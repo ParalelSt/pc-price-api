@@ -57,6 +57,19 @@ Output:
 
 ## 🚀 Quick Start
 
+### 0. Ingest Component Data (NEW!)
+
+The API uses a **cached data ingestion system** instead of hardcoded JSON:
+
+```bash
+# Fetch and cache component data (run once before starting API)
+npm run ingest
+
+# This creates data-cache/ with CPUs, GPUs, and price data
+```
+
+For details on scheduling updates, see [Data Ingestion Quick Start](docs/DATA_INGESTION_QUICKSTART.md).
+
 ### 1. Installation
 
 ```bash
